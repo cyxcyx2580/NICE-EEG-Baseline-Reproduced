@@ -1,0 +1,19 @@
+# 忽略数据和预处理结果
+Data/
+Raw_data/
+Preprocessed_data_250Hz/
+dnn_feature/
+*.npy
+
+# 忽略训练保存的模型权重和日志
+model/
+results/
+*.pth
+*.log
+*.csv
+
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+.idea/
+.vscode/
